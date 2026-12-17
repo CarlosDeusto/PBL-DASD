@@ -1,0 +1,4 @@
+D:/Carlos/PBL/vitis/plat_pbl_4/zynq_fsbl/build/CMakeFiles/fsbl.elf.dir
+D:/Carlos/PBL/vitis/plat_pbl_4/zynq_fsbl/build/CMakeFiles/print_build_info.dir
+D:/Carlos/PBL/vitis/plat_pbl_4/zynq_fsbl/build/CMakeFiles/edit_cache.dir
+D:/Carlos/PBL/vitis/plat_pbl_4/zynq_fsbl/build/CMakeFiles/rebuild_cache.dir
