@@ -39,7 +39,7 @@
 					"usingPs7Init": {
 						"runPs7Init": true,
 						"runPs7PostInit": true,
-						"ps7InitTclFile": "D:\\Carlos\\PBL\\vitis\\app_pbl_4\\_ide\\psinit\\ps7_init.tcl"
+						"ps7InitTclFile": "${workspaceFolder}\\app_pbl_4\\_ide\\psinit\\ps7_init.tcl"
 					}
 				},
 				"downloadElf": [
